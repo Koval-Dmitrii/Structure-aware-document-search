@@ -4,8 +4,10 @@
 
 ## Запуск
 
+Проверено на Python 3.15.2.
+
 ```bash
-python -m pip install jupyterlab numpy pandas sentence-transformers
+python -m pip install -r requirements.txt
 jupyter lab analysis.ipynb
 ```
 
